@@ -1,6 +1,6 @@
 # Roadmap
 
-## v0.1
+## v0.1.0
 
 - CLI project setup
 - GDD section linter
@@ -8,20 +8,20 @@
 - Release checklist generator
 - Example project
 
-## v0.2
+## v0.2.0
 
 - Asset list validator
 - YAML config support
 - Custom required sections
 - Better error messages
 
-## v0.3
+## v0.3.0
 
 - QA checklist generator
 - Changelog generator
 - GitHub Action integration
 
-## v1.0
+## v1.0.0
 
 - Stable CLI API
 - Plugin system
