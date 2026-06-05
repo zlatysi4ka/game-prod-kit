@@ -1,0 +1,5 @@
+{
+  "start_button": "Старт",
+  "exit_button": "Выход",
+  "score_label": "Счёт: {score}"
+}
